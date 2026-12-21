@@ -1,4 +1,6 @@
 # 微信视频号与公众号 MCP | WeChat Channels and Official Account MCP
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-devinchen2014-wechat-channels-mcp-c3833e2b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-devinchen2014-wechat-channels-mcp-c3833e2b)
+
 
 LobeHub 用户请使用 [LobeHub setup / 接入说明](LOBEHUB.md)，包含专属官网入口、认证和来源配置。
 
